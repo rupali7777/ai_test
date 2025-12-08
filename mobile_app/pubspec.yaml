@@ -1,0 +1,39 @@
+name: calculator_app
+description: A comprehensive calculator app with multiple calculator types including general, scientific, interest, and more.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI and Design
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+
+  # State Management
+  provider: ^6.1.1
+
+  # Math Operations
+  math_expressions: ^3.1.0
+
+  # Utilities
+  intl: ^0.20.2
+  shared_preferences: ^2.3.4
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment to add assets
+  # assets:
+  #   - images/

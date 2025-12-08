@@ -1,0 +1,412 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:2:1-66:12
+INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:2:1-66:12
+INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:2:1-66:12
+INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:2:1-66:12
+MERGED from [:react-native-svg] /Users/biren/code/alarm-clock-app-2/node_modules/react-native-svg/android/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.react:react-android:0.81.0] /Users/biren/.gradle/caches/8.13/transforms/f4b034cf383587208f26b80e7e8dd798/transformed/jetified-react-android-0.81.0-release/AndroidManifest.xml:2:1-12:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/biren/.gradle/caches/8.13/transforms/0d2879419c3c8c2d2c6e4b60a3bebdea/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/biren/.gradle/caches/8.13/transforms/7ead05ab9841fe2af6a1f9fc48236d57/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:fresco:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/4db3e91e619fa92938f82a8d2b1bd5c5/transformed/jetified-fresco-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/53df1599300853b44bdd244363badc59/transformed/jetified-imagepipeline-okhttp3-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:drawee:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/cbfd2925411258cc2be6f3a7835fd587/transformed/jetified-drawee-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagefilters:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/f53d5eb7a4d834da8bd4f74815c6b229/transformed/jetified-nativeimagefilters-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-native:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/d33771e55dee64a94ba975ec56072867/transformed/jetified-memory-type-native-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-java:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/5d4fa229fbb99881df00deae600d6270/transformed/jetified-memory-type-java-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-native:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/a33da18d7b29c74a60c6dbee0e515360/transformed/jetified-imagepipeline-native-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/75b15f4d331e6d2d45ae73e5189af91f/transformed/jetified-memory-type-ashmem-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/0cf1d1157a3f31b664a680e19df6ddc6/transformed/jetified-imagepipeline-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/a103c59fc1f5c910f41521fafb16cdcb/transformed/jetified-nativeimagetranscoder-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-base:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/4c5700077141364643ecc64624c152f0/transformed/jetified-imagepipeline-base-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:urimod:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/e87016ae2e63f1f6b2885939a427eb85/transformed/jetified-urimod-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:vito-source:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/475c6fbfb0138f53f79dc026a3073770/transformed/jetified-vito-source-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:middleware:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/6933e7fc8fff61d1f3c071b643cdf8a2/transformed/jetified-middleware-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:ui-common:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/cc70f36a3bcbd62c63c762ecaab1b2e0/transformed/jetified-ui-common-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/biren/.gradle/caches/8.13/transforms/036969b885da388da9d41c2d903c1f64/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.7.0] /Users/biren/.gradle/caches/8.13/transforms/70a63649b19a2ad3a08201b5b2caa53a/transformed/jetified-activity-1.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/1ddc205d01be962b1f9d7b02e86e9999/transformed/jetified-autofill-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/c992c56824bdcf6c72621b5be39b5032/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/a77b9cc5f993ed8d5ed8ec2afd275afc/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/8e393ae4986e6c531823cc66c38d89b4/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/98d95fbfa1e84a0a72453abded41f45e/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/3f7975c969fdc8e21c86329b4936895a/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.facebook.fresco:soloader:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/facc52c17969850219d77d5d45dabe92/transformed/jetified-soloader-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:fbcore:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/863f5a5b7ea0df3d0eb4052ccf737517/transformed/jetified-fbcore-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/c8e4c93ac22be7aa271d607f9f338e99/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/fc72bb3413877c86f8d19f75bd76782f/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/040c4cd1db384dfad70ddaf36050ead8/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/bfeff63d8fe5d4439c26e69f887138ae/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/d109d1ef812960a71dbca883cd55a28f/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/8a6287416940cc8a1ed0cbded853035d/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/5a493428a0d52d059b3193b9215b6320/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/21ca9a8efcbf9cdd8a6dcabc53f745c2/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/7e3b1cd2f9e00d934597111202c92ff8/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/biren/.gradle/caches/8.13/transforms/f5470c9de5480a0687e0eef1507297b6/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.facebook.fresco:ui-core:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/0f4bfba6040fb1b3d1b7416f9f4def63/transformed/jetified-ui-core-3.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.react:hermes-android:0.81.0] /Users/biren/.gradle/caches/8.13/transforms/17c8a9e522545a9d0fc3dacc1f7dc6b5/transformed/jetified-hermes-android-0.81.0-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/8902627275951aeae334ea14109e9f6b/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/3668c07d5302e4063ac614f78508a439/transformed/jetified-tracing-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/ea2fa2dcb1cba96bfe56c901953877ea/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/33aad78d6f41baf4cc0d1687f2f5ab68/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/685bcb1fe257202d993857d2387c5309/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/biren/.gradle/caches/8.13/transforms/de54f5a777d523081df2544c8bc6d896/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/biren/.gradle/caches/8.13/transforms/bd5ed8f673882d861fde9648166a8f93/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fbjni:fbjni:0.7.0] /Users/biren/.gradle/caches/8.13/transforms/2fa039ba1da0a16094b2afcbdd473ce6/transformed/jetified-fbjni-0.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/biren/.gradle/caches/8.13/transforms/da269d7ab1320d8974625f25ca7dc6ad/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:2:1-17:12
+	package
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:3:5-36
+		INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:6:5-76
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:6:22-74
+uses-permission#android.permission.VIBRATE
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:7:5-65
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:7:22-63
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:10:5-78
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:10:22-76
+uses-permission#android.permission.USE_EXACT_ALARM
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:11:5-73
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:11:22-71
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:12:5-80
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:12:22-78
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:13:5-67
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:13:22-65
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:16:5-76
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:16:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:17:5-91
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:17:22-89
+uses-permission#android.permission.USE_FULL_SCREEN_INTENT
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:20:5-80
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:20:22-78
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:23:5-94
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:23:22-92
+application
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:25:5-65:19
+INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:25:5-65:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/8902627275951aeae334ea14109e9f6b/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/8902627275951aeae334ea14109e9f6b/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/685bcb1fe257202d993857d2387c5309/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/685bcb1fe257202d993857d2387c5309/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/biren/.gradle/caches/8.13/transforms/da269d7ab1320d8974625f25ca7dc6ad/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:11:5-15:19
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/biren/.gradle/caches/8.13/transforms/da269d7ab1320d8974625f25ca7dc6ad/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:11:5-15:19
+	android:extractNativeLibs
+		INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:32:9-35
+	android:label
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:27:9-41
+	android:roundIcon
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:29:9-54
+	android:icon
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:28:9-43
+	android:allowBackup
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:30:9-36
+	android:theme
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:31:9-40
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:26:9-40
+activity#com.alarmclockpro.com.MainActivity
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:34:9-47:20
+	android:label
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:36:13-45
+	android:turnScreenOn
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:42:13-40
+	android:showWhenLocked
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:41:13-42
+	android:launchMode
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:38:13-44
+	android:windowSoftInputMode
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:39:13-55
+	android:exported
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:40:13-36
+	android:configChanges
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:37:13-122
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:35:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:43:13-46:29
+action#android.intent.action.MAIN
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:44:17-68
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:44:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:45:17-76
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:45:27-74
+receiver#app.notifee.core.AlarmReceiver
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:50:9-58:20
+	android:exported
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:52:13-37
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:51:13-58
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.QUICKBOOT_POWERON+action:name:com.htc.intent.action.QUICKBOOT_POWERON
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:53:13-57:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:54:17-78
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:54:25-76
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:55:17-81
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:55:25-79
+action#com.htc.intent.action.QUICKBOOT_POWERON
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:56:17-81
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:56:25-79
+service#app.notifee.core.ForegroundService
+ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:61:9-64:39
+	android:exported
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:64:13-37
+	android:foregroundServiceType
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:63:13-58
+	android:name
+		ADDED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml:62:13-62
+uses-sdk
+INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml
+INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml
+MERGED from [:react-native-svg] /Users/biren/code/alarm-clock-app-2/node_modules/react-native-svg/android/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:react-native-svg] /Users/biren/code/alarm-clock-app-2/node_modules/react-native-svg/android/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.react:react-android:0.81.0] /Users/biren/.gradle/caches/8.13/transforms/f4b034cf383587208f26b80e7e8dd798/transformed/jetified-react-android-0.81.0-release/AndroidManifest.xml:10:5-44
+MERGED from [com.facebook.react:react-android:0.81.0] /Users/biren/.gradle/caches/8.13/transforms/f4b034cf383587208f26b80e7e8dd798/transformed/jetified-react-android-0.81.0-release/AndroidManifest.xml:10:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/biren/.gradle/caches/8.13/transforms/0d2879419c3c8c2d2c6e4b60a3bebdea/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/biren/.gradle/caches/8.13/transforms/0d2879419c3c8c2d2c6e4b60a3bebdea/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/biren/.gradle/caches/8.13/transforms/7ead05ab9841fe2af6a1f9fc48236d57/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/biren/.gradle/caches/8.13/transforms/7ead05ab9841fe2af6a1f9fc48236d57/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fresco:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/4db3e91e619fa92938f82a8d2b1bd5c5/transformed/jetified-fresco-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fresco:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/4db3e91e619fa92938f82a8d2b1bd5c5/transformed/jetified-fresco-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/53df1599300853b44bdd244363badc59/transformed/jetified-imagepipeline-okhttp3-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/53df1599300853b44bdd244363badc59/transformed/jetified-imagepipeline-okhttp3-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/cbfd2925411258cc2be6f3a7835fd587/transformed/jetified-drawee-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/cbfd2925411258cc2be6f3a7835fd587/transformed/jetified-drawee-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/f53d5eb7a4d834da8bd4f74815c6b229/transformed/jetified-nativeimagefilters-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/f53d5eb7a4d834da8bd4f74815c6b229/transformed/jetified-nativeimagefilters-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/d33771e55dee64a94ba975ec56072867/transformed/jetified-memory-type-native-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/d33771e55dee64a94ba975ec56072867/transformed/jetified-memory-type-native-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/5d4fa229fbb99881df00deae600d6270/transformed/jetified-memory-type-java-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/5d4fa229fbb99881df00deae600d6270/transformed/jetified-memory-type-java-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/a33da18d7b29c74a60c6dbee0e515360/transformed/jetified-imagepipeline-native-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/a33da18d7b29c74a60c6dbee0e515360/transformed/jetified-imagepipeline-native-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/75b15f4d331e6d2d45ae73e5189af91f/transformed/jetified-memory-type-ashmem-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/75b15f4d331e6d2d45ae73e5189af91f/transformed/jetified-memory-type-ashmem-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/0cf1d1157a3f31b664a680e19df6ddc6/transformed/jetified-imagepipeline-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/0cf1d1157a3f31b664a680e19df6ddc6/transformed/jetified-imagepipeline-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/a103c59fc1f5c910f41521fafb16cdcb/transformed/jetified-nativeimagetranscoder-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/a103c59fc1f5c910f41521fafb16cdcb/transformed/jetified-nativeimagetranscoder-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/4c5700077141364643ecc64624c152f0/transformed/jetified-imagepipeline-base-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/4c5700077141364643ecc64624c152f0/transformed/jetified-imagepipeline-base-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:urimod:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/e87016ae2e63f1f6b2885939a427eb85/transformed/jetified-urimod-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:urimod:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/e87016ae2e63f1f6b2885939a427eb85/transformed/jetified-urimod-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:vito-source:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/475c6fbfb0138f53f79dc026a3073770/transformed/jetified-vito-source-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:vito-source:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/475c6fbfb0138f53f79dc026a3073770/transformed/jetified-vito-source-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/6933e7fc8fff61d1f3c071b643cdf8a2/transformed/jetified-middleware-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/6933e7fc8fff61d1f3c071b643cdf8a2/transformed/jetified-middleware-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/cc70f36a3bcbd62c63c762ecaab1b2e0/transformed/jetified-ui-common-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/cc70f36a3bcbd62c63c762ecaab1b2e0/transformed/jetified-ui-common-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/biren/.gradle/caches/8.13/transforms/036969b885da388da9d41c2d903c1f64/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/biren/.gradle/caches/8.13/transforms/036969b885da388da9d41c2d903c1f64/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.7.0] /Users/biren/.gradle/caches/8.13/transforms/70a63649b19a2ad3a08201b5b2caa53a/transformed/jetified-activity-1.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.7.0] /Users/biren/.gradle/caches/8.13/transforms/70a63649b19a2ad3a08201b5b2caa53a/transformed/jetified-activity-1.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/1ddc205d01be962b1f9d7b02e86e9999/transformed/jetified-autofill-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/1ddc205d01be962b1f9d7b02e86e9999/transformed/jetified-autofill-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/c992c56824bdcf6c72621b5be39b5032/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/c992c56824bdcf6c72621b5be39b5032/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/a77b9cc5f993ed8d5ed8ec2afd275afc/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/a77b9cc5f993ed8d5ed8ec2afd275afc/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/8e393ae4986e6c531823cc66c38d89b4/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/8e393ae4986e6c531823cc66c38d89b4/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/98d95fbfa1e84a0a72453abded41f45e/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/98d95fbfa1e84a0a72453abded41f45e/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/3f7975c969fdc8e21c86329b4936895a/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/3f7975c969fdc8e21c86329b4936895a/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.facebook.fresco:soloader:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/facc52c17969850219d77d5d45dabe92/transformed/jetified-soloader-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:soloader:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/facc52c17969850219d77d5d45dabe92/transformed/jetified-soloader-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/863f5a5b7ea0df3d0eb4052ccf737517/transformed/jetified-fbcore-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/863f5a5b7ea0df3d0eb4052ccf737517/transformed/jetified-fbcore-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/c8e4c93ac22be7aa271d607f9f338e99/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/c8e4c93ac22be7aa271d607f9f338e99/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/fc72bb3413877c86f8d19f75bd76782f/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/fc72bb3413877c86f8d19f75bd76782f/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/040c4cd1db384dfad70ddaf36050ead8/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/040c4cd1db384dfad70ddaf36050ead8/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/bfeff63d8fe5d4439c26e69f887138ae/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/bfeff63d8fe5d4439c26e69f887138ae/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/d109d1ef812960a71dbca883cd55a28f/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/d109d1ef812960a71dbca883cd55a28f/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/8a6287416940cc8a1ed0cbded853035d/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/8a6287416940cc8a1ed0cbded853035d/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/5a493428a0d52d059b3193b9215b6320/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/5a493428a0d52d059b3193b9215b6320/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/21ca9a8efcbf9cdd8a6dcabc53f745c2/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/21ca9a8efcbf9cdd8a6dcabc53f745c2/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/7e3b1cd2f9e00d934597111202c92ff8/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/7e3b1cd2f9e00d934597111202c92ff8/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/biren/.gradle/caches/8.13/transforms/f5470c9de5480a0687e0eef1507297b6/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/biren/.gradle/caches/8.13/transforms/f5470c9de5480a0687e0eef1507297b6/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [com.facebook.fresco:ui-core:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/0f4bfba6040fb1b3d1b7416f9f4def63/transformed/jetified-ui-core-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-core:3.6.0] /Users/biren/.gradle/caches/8.13/transforms/0f4bfba6040fb1b3d1b7416f9f4def63/transformed/jetified-ui-core-3.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.react:hermes-android:0.81.0] /Users/biren/.gradle/caches/8.13/transforms/17c8a9e522545a9d0fc3dacc1f7dc6b5/transformed/jetified-hermes-android-0.81.0-release/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.react:hermes-android:0.81.0] /Users/biren/.gradle/caches/8.13/transforms/17c8a9e522545a9d0fc3dacc1f7dc6b5/transformed/jetified-hermes-android-0.81.0-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/8902627275951aeae334ea14109e9f6b/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/8902627275951aeae334ea14109e9f6b/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/3668c07d5302e4063ac614f78508a439/transformed/jetified-tracing-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.1.0] /Users/biren/.gradle/caches/8.13/transforms/3668c07d5302e4063ac614f78508a439/transformed/jetified-tracing-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/ea2fa2dcb1cba96bfe56c901953877ea/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/ea2fa2dcb1cba96bfe56c901953877ea/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/33aad78d6f41baf4cc0d1687f2f5ab68/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/biren/.gradle/caches/8.13/transforms/33aad78d6f41baf4cc0d1687f2f5ab68/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/685bcb1fe257202d993857d2387c5309/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/685bcb1fe257202d993857d2387c5309/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/biren/.gradle/caches/8.13/transforms/de54f5a777d523081df2544c8bc6d896/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/biren/.gradle/caches/8.13/transforms/de54f5a777d523081df2544c8bc6d896/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/biren/.gradle/caches/8.13/transforms/bd5ed8f673882d861fde9648166a8f93/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/biren/.gradle/caches/8.13/transforms/bd5ed8f673882d861fde9648166a8f93/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fbjni:fbjni:0.7.0] /Users/biren/.gradle/caches/8.13/transforms/2fa039ba1da0a16094b2afcbdd473ce6/transformed/jetified-fbjni-0.7.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fbjni:fbjni:0.7.0] /Users/biren/.gradle/caches/8.13/transforms/2fa039ba1da0a16094b2afcbdd473ce6/transformed/jetified-fbjni-0.7.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/biren/.gradle/caches/8.13/transforms/da269d7ab1320d8974625f25ca7dc6ad/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/biren/.gradle/caches/8.13/transforms/da269d7ab1320d8974625f25ca7dc6ad/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:7:5-9:41
+	android:targetSdkVersion
+		INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/biren/code/alarm-clock-app-2/android/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/8902627275951aeae334ea14109e9f6b/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/biren/.gradle/caches/8.13/transforms/8902627275951aeae334ea14109e9f6b/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/biren/.gradle/caches/8.13/transforms/636611fcf4fa7d7b66c77fdf3b9e5140/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.alarmclockpro.com.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.alarmclockpro.com.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/biren/.gradle/caches/8.13/transforms/04cd39e05959c989876d4eacd742dd97/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/biren/.gradle/caches/8.13/transforms/e732660258f0b3860f1e06d98f4c4270/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/biren/.gradle/caches/8.13/transforms/3fe75cb3e8de5d6823aebfbd533a6f2f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+meta-data#com.facebook.soloader.enabled
+ADDED from [com.facebook.soloader:soloader:0.12.1] /Users/biren/.gradle/caches/8.13/transforms/da269d7ab1320d8974625f25ca7dc6ad/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:12:9-14:37
+	android:value
+		ADDED from [com.facebook.soloader:soloader:0.12.1] /Users/biren/.gradle/caches/8.13/transforms/da269d7ab1320d8974625f25ca7dc6ad/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:14:13-34
+	android:name
+		ADDED from [com.facebook.soloader:soloader:0.12.1] /Users/biren/.gradle/caches/8.13/transforms/da269d7ab1320d8974625f25ca7dc6ad/transformed/jetified-soloader-0.12.1/AndroidManifest.xml:13:13-57

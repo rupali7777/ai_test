@@ -1,0 +1,62 @@
+{
+  "reactNativeVersion": "0.81",
+  "project": {
+    "android": {
+      "sourceDir": "/Users/biren/code/alarm-clock-app 2/android",
+      "appName": "app",
+      "packageName": "com.alarmclockpro.com"
+    }
+  },
+  "dependencies": {
+    "@notifee/react-native": {
+      "root": "/Users/biren/code/alarm-clock-app 2/node_modules/@notifee/react-native",
+      "platforms": {
+        "android": {
+          "sourceDir": "/Users/biren/code/alarm-clock-app 2/node_modules/@notifee/react-native/android",
+          "packageImportPath": "import io.invertase.notifee.NotifeePackage;",
+          "packageInstance": "new NotifeePackage()"
+        }
+      }
+    },
+    "@react-native-async-storage/async-storage": {
+      "root": "/Users/biren/code/alarm-clock-app 2/node_modules/@react-native-async-storage/async-storage",
+      "platforms": {
+        "android": {
+          "sourceDir": "/Users/biren/code/alarm-clock-app 2/node_modules/@react-native-async-storage/async-storage/android",
+          "packageImportPath": "import com.reactnativecommunity.asyncstorage.AsyncStoragePackage;",
+          "packageInstance": "new AsyncStoragePackage()"
+        }
+      }
+    },
+    "@react-native-community/datetimepicker": {
+      "root": "/Users/biren/code/alarm-clock-app 2/node_modules/@react-native-community/datetimepicker",
+      "platforms": {
+        "android": {
+          "sourceDir": "/Users/biren/code/alarm-clock-app 2/node_modules/@react-native-community/datetimepicker/android",
+          "packageImportPath": "import com.reactcommunity.rndatetimepicker.RNDateTimePickerPackage;",
+          "packageInstance": "new RNDateTimePickerPackage()"
+        }
+      }
+    },
+    "react-native-sound": {
+      "root": "/Users/biren/code/alarm-clock-app 2/node_modules/react-native-sound",
+      "platforms": {
+        "android": {
+          "sourceDir": "/Users/biren/code/alarm-clock-app 2/node_modules/react-native-sound/android",
+          "packageImportPath": "import com.zmxv.RNSound.RNSoundPackage;",
+          "packageInstance": "new RNSoundPackage()"
+        }
+      }
+    },
+    "react-native-svg": {
+      "root": "/Users/biren/code/alarm-clock-app 2/node_modules/react-native-svg",
+      "platforms": {
+        "android": {
+          "sourceDir": "/Users/biren/code/alarm-clock-app 2/node_modules/react-native-svg/android",
+          "packageImportPath": "import com.horcrux.svg.SvgPackage;",
+          "packageInstance": "new SvgPackage()"
+        }
+      }
+    }
+  }
+}
